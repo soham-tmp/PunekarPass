@@ -1,0 +1,4074 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T22:26:36Z",
+    "timestamp_areas_base": "2026-12-04T18:57:36Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2194045720,
+  "lat": 18.5038889,
+  "lon": 73.8076730,
+  "tags": {
+    "AND_a_nosr_p": "10005645",
+    "name": "Kothrud",
+    "name:en": "Kothrud",
+    "name:mr": "कोथरूड",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "postal_code": "411038",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "Kothrud",
+    "source": "AND",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2432308147,
+  "lat": 18.5814473,
+  "lon": 73.8326856,
+  "tags": {
+    "internet_access": "no",
+    "name": "Dapodi",
+    "network": "Pune Metro",
+    "operator": "Central Railway",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "DAPD",
+    "train": "yes",
+    "wikidata": "Q15212786",
+    "wikipedia": "en:Dapodi railway station"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584959,
+  "lat": 18.5304297,
+  "lon": 73.8487146,
+  "tags": {
+    "construction": "station",
+    "name": "Shivajinagar",
+    "name:en": "Shivajinagar",
+    "name:hi": "शिवाजीनगर",
+    "name:mr": "शिवाजीनगर",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584963,
+  "lat": 18.5911058,
+  "lon": 73.8311472,
+  "tags": {
+    "name": "Phugewadi",
+    "name:mr": "फुगेवाडी",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584964,
+  "lat": 18.5797092,
+  "lon": 73.7615418,
+  "tags": {
+    "layer": "3",
+    "name": "Shree Shiv Chhatrapati Sports Complex Mahalunge",
+    "name:en": "Shree Shiv Chhatrapati Sports Complex Mahalunge",
+    "name:hi": "श्री शिवछत्रपती क्रीडा संकुल महाळुंगे",
+    "name:mr": "श्री शिवछत्रपती क्रीडा संकुल महाळुंगे",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142007969"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584965,
+  "lat": 18.5881015,
+  "lon": 73.7028954,
+  "tags": {
+    "layer": "3",
+    "name": "Maan Bus Depot",
+    "name:en": "Maan Bus Depot",
+    "name:hi": "मान बस डेपो",
+    "name:mr": "माण बस डेपो",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993574"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584969,
+  "lat": 18.5502871,
+  "lon": 73.8458072,
+  "tags": {
+    "construction": "station",
+    "construction:railway": "station",
+    "layer": "2",
+    "name": "Range Hills",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584973,
+  "lat": 18.5792129,
+  "lon": 73.6880159,
+  "tags": {
+    "layer": "3",
+    "name": "Maan",
+    "name:en": "Maan",
+    "name:hi": "मान",
+    "name:mr": "माण",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141988965"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584975,
+  "lat": 18.5837649,
+  "lon": 73.8337656,
+  "tags": {
+    "name": "Dapodi",
+    "name:mr": "दापोडी",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q121140110"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584980,
+  "lat": 18.5227443,
+  "lon": 73.8533499,
+  "tags": {
+    "name": "PMC Bhavan",
+    "name:mr": "पुणे मनपा स्थानक",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "PMC",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584983,
+  "lat": 18.5941952,
+  "lon": 73.7092228,
+  "tags": {
+    "name": "Hinjawadi Phase 2 Circle 2",
+    "name:en": "Hinjawadi Phase 2 Circle 2",
+    "name:hi": "हिंजवडी फेज़ २ सर्कल २",
+    "name:mr": "हिंजवडी फेज २ सर्कल २",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase II - Circle II",
+    "official_name:en": "Hinjawadi Phase II - Circle II",
+    "official_name:hi": "हिंजवडी फेज़ २ - सर्कल २",
+    "official_name:mr": "हिंजवडी फेज २ - सर्कल २",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993653"
+  }
+},
+{
+  "type": "node",
+  "id": 7944584984,
+  "lat": 18.5327176,
+  "lon": 73.8777486,
+  "tags": {
+    "layer": "2",
+    "name": "Ruby Hall Clinic",
+    "name:mr": "रुबी हॉल क्लिनिक",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "RUC",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q121161769"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597685,
+  "lat": 18.5267201,
+  "lon": 73.8577478,
+  "tags": {
+    "name": "District Court (Aqua Line)",
+    "name:mr": "जिल्हा न्यायालय",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597688,
+  "lat": 18.5840185,
+  "lon": 73.6948179,
+  "tags": {
+    "layer": "3",
+    "name": "Maan MIDC Circle - Phase 2",
+    "name:en": "Maan MIDC Circle - Phase 2",
+    "name:hi": "माण एमआयडीसी सर्कल - फेज़ २",
+    "name:mr": "मान एमआयडीसी सर्कल - फेज २",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Maan MIDC Circle - Phase II",
+    "official_name:en": "Maan MIDC Circle - Phase II",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993503"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597690,
+  "lat": 18.6145248,
+  "lon": 73.8157455,
+  "tags": {
+    "name": "Sant Tukaram Nagar",
+    "name:mr": "संत तुकाराम नगर",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Pune Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597694,
+  "lat": 18.5128979,
+  "lon": 73.8570097,
+  "tags": {
+    "name:en": "Mahatma Phule Mandai",
+    "name:mr": "महात्मा फुले मंदाई",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "old_name": "Mandai मंडई",
+    "operator": "MahaMetro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q130381236",
+    "wikipedia": "en:Mandai metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597695,
+  "lat": 18.5330060,
+  "lon": 73.8414867,
+  "tags": {
+    "name": "Agriculture College",
+    "name:en": "Agriculture College",
+    "name:mr": "कृषि महाविद्यालय",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141989122"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597696,
+  "lat": 18.5965900,
+  "lon": 73.7171607,
+  "tags": {
+    "name": "Hinjawadi Phase 2 Circle 1",
+    "name:en": "Hinjawadi Phase 2 Circle 1",
+    "name:hi": "हिंजवडी फेज़ २ सर्कल १",
+    "name:mr": "हिंजवडी फेज २ सर्कल १",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase II - Circle I",
+    "official_name:en": "Hinjawadi Phase II - Circle I",
+    "official_name:hi": "हिंजवडी फेज़ २ - सर्कल १",
+    "official_name:mr": "हिंजवडी फेज २ - सर्कल १",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993708"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597699,
+  "lat": 18.5996201,
+  "lon": 73.8272644,
+  "tags": {
+    "name": "Kasarwadi",
+    "name:mr": "कासारवाडी",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597700,
+  "lat": 18.5363707,
+  "lon": 73.8366919,
+  "tags": {
+    "construction": "station",
+    "construction:railway": "station",
+    "name": "Bhosalenagar RBI",
+    "name:en": "Bhosalenagar RBI",
+    "name:hi": "भोसलेनगर आरबीआय",
+    "name:mr": "भोसलेनगर आरबीआय",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597702,
+  "lat": 18.5902986,
+  "lon": 73.7575587,
+  "tags": {
+    "name": "Wakad Chowk",
+    "name:en": "Wakad Chowk",
+    "name:hi": "वाकड चौक",
+    "name:mr": "वाकड चौक",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142007073"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597706,
+  "lat": 18.6093030,
+  "lon": 73.8200965,
+  "tags": {
+    "name": "Nashik Phata",
+    "name:mr": "नाशिक फाटा",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Pune Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597709,
+  "lat": 18.5081264,
+  "lon": 73.7929525,
+  "tags": {
+    "layer": "2",
+    "name": "Kothrud Bus Depot",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597710,
+  "lat": 18.4997453,
+  "lon": 73.8574604,
+  "tags": {
+    "name": "Swargate",
+    "name:en": "Swargate",
+    "name:hi": "स्वारगेट",
+    "name:mr": "स्वारगेट",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "Swargate",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q130381241",
+    "wikipedia": "en:Swargate metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 7944597711,
+  "lat": 18.5696611,
+  "lon": 73.8381029,
+  "tags": {
+    "name": "Bopodi",
+    "name:mr": "बोपोडी",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q121140108"
+  }
+},
+{
+  "type": "node",
+  "id": 9599243853,
+  "lat": 18.5071853,
+  "lon": 73.8051948,
+  "tags": {
+    "name": "Vanaz",
+    "name:mr": "वनाज",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "VNZ",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9599243854,
+  "lat": 18.5095724,
+  "lon": 73.8140749,
+  "tags": {
+    "name": "Anandnagar",
+    "name:mr": "आनंदनगर",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "AND",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9599243855,
+  "lat": 18.5088850,
+  "lon": 73.8221440,
+  "tags": {
+    "name": "Paud Phata",
+    "name:mr": "पौड फाटा",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "old_name": "Ideal Colony",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "Paud Phata",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9599243856,
+  "lat": 18.5073567,
+  "lon": 73.8287815,
+  "tags": {
+    "name": "SNDT College",
+    "name:mr": "एसएनडीटी कॉलेज",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "old_name": "Nalstop",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "NST",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9599243857,
+  "lat": 18.5119886,
+  "lon": 73.8380505,
+  "tags": {
+    "name": "Garware College",
+    "name:mr": "गरवारे महाविद्यालय",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "GWC",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10214268972,
+  "lat": 18.6293185,
+  "lon": 73.8032857,
+  "tags": {
+    "name": "Pimpri Chinchwad Municipal Corporation (PCMC)",
+    "name:mr": "पिंपरी-चिंचवड मनपा भवन",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097510271,
+  "lat": 18.5321720,
+  "lon": 73.8496602,
+  "tags": {
+    "name": "Shivaji Nagar",
+    "name:en": "Shivaji Nagar",
+    "name:hi": "शिवाजी नगर",
+    "name:mr": "शिवाजी नगर",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q121139922",
+    "wikipedia": "en:Shivaji Nagar metro station (Pune)"
+  }
+},
+{
+  "type": "node",
+  "id": 11097510274,
+  "lat": 18.5267856,
+  "lon": 73.8568986,
+  "tags": {
+    "name": "District Court (Purple Line)",
+    "name:en": "District Court",
+    "name:mr": "जिल्हा न्यायालय",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "CVC",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527718,
+  "lat": 18.5200806,
+  "lon": 73.8473830,
+  "tags": {
+    "name": "Chhatrapati Sambhaji Udyan",
+    "name:mr": "छत्रपती संभाजी उद्यान",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "SAN",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11097527725,
+  "lat": 18.5164485,
+  "lon": 73.8444458,
+  "tags": {
+    "name": "Deccan Gymkhana",
+    "name:mr": "डेक्कन जिमखाना",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "DGK",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340649,
+  "lat": 18.5405933,
+  "lon": 73.8834394,
+  "tags": {
+    "layer": "2",
+    "name": "Bund Garden",
+    "name:mr": "बंड गार्डन",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "BUN",
+    "station": "subway",
+    "subway": "yes",
+    "wheelchair": "yes",
+    "wikidata": "Q124762850",
+    "wikipedia": "en:Bund Garden metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340652,
+  "lat": 18.5453027,
+  "lon": 73.8866211,
+  "tags": {
+    "name": "Yerwada",
+    "name:hi": "येरवडा",
+    "name:mr": "येरवडा",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikipedia": "en:Yerwada metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340655,
+  "lat": 18.5444806,
+  "lon": 73.9056979,
+  "tags": {
+    "name": "Kalyani Nagar",
+    "name:mr": "कल्याणी नगर",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikipedia": "en:Kalyani Nagar metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 11699340657,
+  "lat": 18.5570280,
+  "lon": 73.9085628,
+  "tags": {
+    "name": "Ramwadi",
+    "name:en": "Ramwadi",
+    "name:mr": "रामवाडी",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikipedia": "en:Ramwadi metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 12211880200,
+  "lat": 18.5213749,
+  "lon": 73.8596235,
+  "tags": {
+    "name": "Kasba Peth कसबा पेठ",
+    "name:en": "Kasba Peth",
+    "name:mr": "कसबा पेठ",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "public_transport": "station",
+    "railway": "station",
+    "ref": "BPO",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q130381226",
+    "wikipedia": "en:Kasba Peth metro station"
+  }
+},
+{
+  "type": "node",
+  "id": 13570390374,
+  "lat": 18.5283954,
+  "lon": 73.8560123,
+  "tags": {
+    "name": "District Court (Pink Line)",
+    "name:en": "District Court (Pink Line)",
+    "name:mr": "जिल्हा न्यायालय (गुलाबी लाईन)",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2026",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13640060834,
+  "lat": 18.5323977,
+  "lon": 73.8513848,
+  "tags": {
+    "name": "Shivaji Nagar Railway Station",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13644302877,
+  "lat": 18.5622619,
+  "lon": 73.8420825,
+  "tags": {
+    "name": "Khadki",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113362,
+  "lat": 18.5423466,
+  "lon": 73.8271729,
+  "tags": {
+    "layer": "3",
+    "name": "Savitribai Phule Pune University",
+    "name:mr": "सावित्रीबाई फुले पुणे विद्यापीठ",
+    "network:wikidata": "Q59155700",
+    "official_name": "Savitribal Phule Pune University",
+    "official_name:en": "Savitribal Phule Pune University",
+    "official_name:mr": "सावित्रीबाई फुले पुणे विद्यापीठ",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142019497"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113363,
+  "lat": 18.5463251,
+  "lon": 73.8196654,
+  "tags": {
+    "layer": "3",
+    "name": "Sakal Nagar",
+    "name:en": "Sakal Nagar",
+    "name:mr": "सकाळ नगर",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142019467"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113364,
+  "lat": 18.5503056,
+  "lon": 73.8082572,
+  "tags": {
+    "layer": "3",
+    "name": "Aundh",
+    "name:en": "Aundh",
+    "name:hi": "औंध",
+    "name:mr": "औंध",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142019387"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113365,
+  "lat": 18.5549554,
+  "lon": 73.7976669,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Baner Pashan Link Road",
+    "name:en": "Baner Pashan Link Road",
+    "name:hi": "बाणेर पाषाण लिंक रोड",
+    "name:mr": "बाणेर पाषाण लिंक रोड",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113366,
+  "lat": 18.5591961,
+  "lon": 73.7905982,
+  "tags": {
+    "construction": "yes",
+    "layer": "3",
+    "name": "Baner Gaon",
+    "name:en": "Baner Gaon",
+    "name:mr": "बाणेर गाव",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2027",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113367,
+  "lat": 18.5641859,
+  "lon": 73.7797665,
+  "tags": {
+    "layer": "3",
+    "name": "Balewadi Phata",
+    "name:en": "Balewadi Phata",
+    "name:mr": "बालेवाडी फाटा",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-25",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142018889"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113368,
+  "lat": 18.5705120,
+  "lon": 73.7748382,
+  "tags": {
+    "layer": "3",
+    "name": "Balewadi High Street",
+    "name:en": "Balewadi High Street",
+    "name:hi": "बालेवाडी हाय स्ट्रीट",
+    "name:mr": "बालेवाडी हाय स्ट्रीट",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-25",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142010465"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113369,
+  "lat": 18.5750336,
+  "lon": 73.7660624,
+  "tags": {
+    "layer": "3",
+    "name": "Mitcon Balewadi",
+    "name:en": "Mitcon Balewadi",
+    "name:hi": "मिटकॉन बालेवाडी",
+    "name:mr": "मिटकॉन बालेवाडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142008919"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113373,
+  "lat": 18.5909665,
+  "lon": 73.7463002,
+  "tags": {
+    "name": "Hinjawadi Phase 1",
+    "name:en": "Hinjawadi Phase 1",
+    "name:hi": "हिंजवडी फेज़ १",
+    "name:mr": "हिंजवडी फेज १",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "official_name": "Hinjawadi Phase - I",
+    "official_name:en": "Hinjawadi Phase - I",
+    "official_name:hi": "हिंजवडी फेज़ - १",
+    "official_name:mr": "हिंजवडी फेज - १",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993948"
+  }
+},
+{
+  "type": "node",
+  "id": 13647113374,
+  "lat": 18.5923946,
+  "lon": 73.7373573,
+  "tags": {
+    "layer": "3",
+    "name": "Shree Shiv Chhatrapati Shivaji Maharaj Chowk Hinjawadi",
+    "name:hi": "श्री शिव छत्रपती शिवाजी महाराज चौक हिंजवडी",
+    "name:mr": "श्री शिव छत्रपती शिवाजी महाराज चौक हिंजवडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993897"
+  }
+},
+{
+  "type": "node",
+  "id": 13647412351,
+  "lat": 18.6625606,
+  "lon": 73.7745745,
+  "tags": {
+    "construction": "yes",
+    "construction:railway": "station",
+    "fixme": "Not precise position yet (2026-03)",
+    "layer": "2",
+    "name": "Bhakti Shakti",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "opening_date": "2029",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13647412352,
+  "lat": 18.6583986,
+  "lon": 73.7783980,
+  "tags": {
+    "construction": "yes",
+    "construction:railway": "station",
+    "fixme": "Not precise position yet (2026-03)",
+    "layer": "2",
+    "name": "Nigdi",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "opening_date": "2029",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13647412354,
+  "lat": 18.6511600,
+  "lon": 73.7847467,
+  "tags": {
+    "construction": "yes",
+    "construction:railway": "station",
+    "fixme": "Not precise position yet (2026-03)",
+    "layer": "2",
+    "name": "Akurdi",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "opening_date": "2029",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13647412355,
+  "lat": 18.6391732,
+  "lon": 73.7949314,
+  "tags": {
+    "construction": "yes",
+    "construction:railway": "station",
+    "fixme": "Not precise position yet (2026-03)",
+    "layer": "2",
+    "name": "Chinchwad",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "opening_date": "2029",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650652439,
+  "lat": 18.5980360,
+  "lon": 74.0045739,
+  "tags": {
+    "layer": "2",
+    "name": "Vitthalwadi",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650652440,
+  "lat": 18.5902162,
+  "lon": 73.9978013,
+  "tags": {
+    "layer": "2",
+    "name": "Bakori Phata",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650652498,
+  "lat": 18.5826643,
+  "lon": 73.9887086,
+  "tags": {
+    "layer": "2",
+    "name": "Siddharth Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650652499,
+  "lat": 18.5806100,
+  "lon": 73.9836486,
+  "tags": {
+    "layer": "2",
+    "name": "Wagholi",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650652500,
+  "lat": 18.5806958,
+  "lon": 73.9789990,
+  "tags": {
+    "layer": "2",
+    "name": "Wagheshwar Temple",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650679301,
+  "lat": 18.5756576,
+  "lon": 73.9626406,
+  "tags": {
+    "layer": "2",
+    "name": "Upper Kharadi Rd",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650679302,
+  "lat": 18.5726091,
+  "lon": 73.9559404,
+  "tags": {
+    "layer": "2",
+    "name": "Ubale Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650679303,
+  "lat": 18.5670968,
+  "lon": 73.9468370,
+  "tags": {
+    "layer": "2",
+    "name": "Tuljabhavani Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13650679304,
+  "lat": 18.5623586,
+  "lon": 73.9378087,
+  "tags": {
+    "layer": "2",
+    "name": "Kharadi Bypass",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13651468960,
+  "lat": 18.5628640,
+  "lon": 73.9284008,
+  "tags": {
+    "layer": "2",
+    "name": "Somnath Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13651468961,
+  "lat": 18.5614823,
+  "lon": 73.9203877,
+  "tags": {
+    "layer": "2",
+    "name": "Viman Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090804,
+  "lat": 18.5026032,
+  "lon": 73.8178150,
+  "tags": {
+    "layer": "2",
+    "name": "Karve Putala",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090805,
+  "lat": 18.5054876,
+  "lon": 73.8242845,
+  "tags": {
+    "layer": "2",
+    "name": "Nal Stop",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090836,
+  "lat": 18.4959875,
+  "lon": 73.8134796,
+  "tags": {
+    "layer": "2",
+    "name": "Dahanukar Colony",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090882,
+  "lat": 18.4880762,
+  "lon": 73.8134605,
+  "tags": {
+    "layer": "2",
+    "name": "Karve Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090903,
+  "lat": 18.4799601,
+  "lon": 73.8055078,
+  "tags": {
+    "layer": "2",
+    "name": "Warje",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090927,
+  "lat": 18.4726158,
+  "lon": 73.8113846,
+  "tags": {
+    "layer": "2",
+    "name": "Daulat Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13652090944,
+  "lat": 18.4671378,
+  "lon": 73.8179520,
+  "tags": {
+    "layer": "2",
+    "name": "Manik Baug",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654853657,
+  "lat": 18.4549986,
+  "lon": 73.7971430,
+  "tags": {
+    "layer": "2",
+    "name": "Dalvewadi",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654853672,
+  "lat": 18.4571846,
+  "lon": 73.8028688,
+  "tags": {
+    "layer": "2",
+    "name": "Nanded City",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654853683,
+  "lat": 18.4589198,
+  "lon": 73.8093956,
+  "tags": {
+    "layer": "2",
+    "name": "Dhayari Phata",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654857836,
+  "lat": 18.4810557,
+  "lon": 73.8258017,
+  "tags": {
+    "layer": "2",
+    "name": "Hingane Chowk",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654857857,
+  "lat": 18.4881031,
+  "lon": 73.8293979,
+  "tags": {
+    "layer": "2",
+    "name": "Rajaram Pul",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654857874,
+  "lat": 18.4948750,
+  "lon": 73.8370477,
+  "tags": {
+    "layer": "2",
+    "name": "Deshpande Udyan",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654857891,
+  "lat": 18.5008404,
+  "lon": 73.8451802,
+  "tags": {
+    "layer": "2",
+    "name": "Dandekar Pul",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654857952,
+  "lat": 18.5007043,
+  "lon": 73.8568717,
+  "tags": {
+    "layer": "2",
+    "name": "Swargate North",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13654973659,
+  "lat": 18.5076364,
+  "lon": 73.7866978,
+  "tags": {
+    "layer": "2",
+    "name": "Chandani Chowk",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13659087340,
+  "lat": 18.4877859,
+  "lon": 73.8575177,
+  "tags": {
+    "layer": "-2",
+    "name": "Market Yard",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13659087365,
+  "lat": 18.4752329,
+  "lon": 73.8562486,
+  "tags": {
+    "layer": "-2",
+    "name": "Bibwewadi",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13659087385,
+  "lat": 18.4610069,
+  "lon": 73.8580973,
+  "tags": {
+    "layer": "-2",
+    "name": "Padmavati",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13659087397,
+  "lat": 18.4532267,
+  "lon": 73.8583793,
+  "tags": {
+    "layer": "-2",
+    "name": "Balaji Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13659088612,
+  "lat": 18.4465735,
+  "lon": 73.8590089,
+  "tags": {
+    "layer": "-2",
+    "name": "Katraj",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661246197,
+  "lat": 18.5014581,
+  "lon": 73.8696161,
+  "tags": {
+    "layer": "2",
+    "name": "Seven Loves Chowk",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661267008,
+  "lat": 18.5027557,
+  "lon": 73.8783694,
+  "tags": {
+    "layer": "2",
+    "name": "Pune Cantonment Board",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661267047,
+  "lat": 18.5064646,
+  "lon": 73.8893882,
+  "tags": {
+    "layer": "2",
+    "name": "Race Course",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661267070,
+  "lat": 18.5065470,
+  "lon": 73.9005261,
+  "tags": {
+    "layer": "2",
+    "name": "Fatima Nagar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661267081,
+  "lat": 18.5063079,
+  "lon": 73.9116278,
+  "tags": {
+    "layer": "2",
+    "name": "Ramtekadi",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "proposed:railway": "station",
+    "public_transport": "station",
+    "railway": "proposed",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13661267088,
+  "lat": 18.5036702,
+  "lon": 73.9227746,
+  "tags": {
+    "name": "Hadapsar",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Maha Metro",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230170,
+  "lat": 18.5944867,
+  "lon": 73.7278263,
+  "tags": {
+    "name": "Padmabhushan Chowk",
+    "name:en": "Padmabhushan Chowk",
+    "name:hi": "पद्मभूषण चौक",
+    "name:mr": "पद्मभूषण चौक",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "opening_date": "2026",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "start_date": "2026-11-03",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q141993804"
+  }
+},
+{
+  "type": "node",
+  "id": 14334230175,
+  "lat": 18.5743428,
+  "lon": 73.7718487,
+  "tags": {
+    "layer": "3",
+    "name": "R K Laxman Museum Balewadi",
+    "name:en": "R K Laxman Museum Balewadi",
+    "name:hi": "आर के लक्ष्मण म्युझियम बालेवाडी",
+    "name:mr": "आर के लक्ष्मण म्युझियम बालेवाडी",
+    "network": "Pune Metro Pink Line",
+    "network:wikidata": "Q59155700",
+    "operator": "PMRDA",
+    "public_transport": "station",
+    "railway": "station",
+    "station": "subway",
+    "subway": "yes",
+    "wikidata": "Q142009629"
+  }
+},
+{
+  "type": "relation",
+  "id": 2309678,
+  "members": [
+    {
+      "type": "way",
+      "ref": 108093171,
+      "role": "platform_entry_only"
+    },
+    {
+      "type": "node",
+      "ref": 2257797462,
+      "role": "stop_entry_only"
+    },
+    {
+      "type": "way",
+      "ref": 217725241,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 2270270792,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 217138698,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 2270270859,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 235145495,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 6586637279,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 235145502,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 6586637278,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 235145494,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 6586637277,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 235145485,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 6586637276,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 235145493,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 6586637275,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323088,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 6586637274,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323087,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 5764400555,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323084,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12183537435,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323083,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12183537414,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323080,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 5764400592,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 628797503,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12183524300,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323078,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 6586492659,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1315005285,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12183524287,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 400644798,
+      "role": "platform_exit_only"
+    },
+    {
+      "type": "node",
+      "ref": 4031818261,
+      "role": "stop_exit_only"
+    },
+    {
+      "type": "way",
+      "ref": 1314946613,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 817667275,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323069,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 661778986,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1314727578,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 817667273,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 216121959,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 121895453,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 216121952,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1314727577,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 217725242,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1314727579,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 217725248,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 217725252,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 217725243,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 816857552,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 816857549,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 217725254,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 217138709,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323066,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 217138699,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 235145498,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 235145489,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1317326425,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1317326426,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1451307137,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1451307138,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323061,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 235145492,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1451291727,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1451291728,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 235145484,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323046,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323051,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1315005294,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1315005293,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1283573313,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1283573314,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 608433096,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1315005289,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1315005288,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323056,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1319799622,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1319799624,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1319799630,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1319799631,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 149003203,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323073,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323072,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323074,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "check_date": "2024-09-18",
+    "from": "Pune Junction",
+    "name": "Pune Suburban Railway: Pune → Lonavala",
+    "network": "Pune Suburban Railway",
+    "operator": "Central Railway",
+    "public_transport:version": "2",
+    "ref": "PSR",
+    "route": "train",
+    "to": "Lonavala",
+    "type": "route",
+    "wikidata": "Q125999109"
+  }
+},
+{
+  "type": "relation",
+  "id": 2309707,
+  "members": [
+    {
+      "type": "way",
+      "ref": 400644798,
+      "role": "platform_entry_only"
+    },
+    {
+      "type": "node",
+      "ref": 4031818261,
+      "role": "stop_entry_only"
+    },
+    {
+      "type": "way",
+      "ref": 1315005284,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12183524288,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323079,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 1131077506,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 628797504,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12183537401,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323081,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 276571377,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323082,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12183537415,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323085,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 12183537437,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323086,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 248180275,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1316323089,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 1131076915,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 235145504,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 2432308807,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 235145487,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 2432308546,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 235145497,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 2432308280,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 235145505,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 2432308201,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 235145500,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 2432308145,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 217138695,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 2270270860,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 217725251,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 2270270796,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 108093171,
+      "role": "platform_exit_only"
+    },
+    {
+      "type": "node",
+      "ref": 2257797462,
+      "role": "stop_exit_only"
+    },
+    {
+      "type": "way",
+      "ref": 1316323074,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323072,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323075,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323071,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 608433097,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1319799629,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1319799628,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1319799623,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1319799621,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323057,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1315005290,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1315005291,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 97699133,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1315005287,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1315005286,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1315005292,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1315005295,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323049,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323047,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 235145483,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1451291726,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1451291725,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 235145486,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323060,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1451307136,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1451307135,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1317326427,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1317326424,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 22981555,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323067,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 217138701,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323068,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 816857550,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 816857551,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 106619172,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 106619291,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 106619311,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1314727580,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 217725240,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1314727581,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 22973191,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 22973190,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 22973189,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 661778995,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1314946614,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1316323070,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1314946613,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "check_date": "2024-09-18",
+    "from": "Lonavala",
+    "name": "Pune Suburban Railway: Lonavala → Pune",
+    "network": "Pune Suburban Railway",
+    "operator": "Central Railway",
+    "public_transport:version": "2",
+    "ref": "PSR",
+    "route": "train",
+    "to": "Pune Junction",
+    "type": "route",
+    "wikidata": "Q125999109"
+  }
+},
+{
+  "type": "relation",
+  "id": 13916704,
+  "members": [
+    {
+      "type": "node",
+      "ref": 11699340656,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11699340654,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11699340651,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1329349438,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 11699340648,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527711,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527713,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527716,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527720,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527722,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527717,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 7944584968,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 9572608811,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564337,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572650936,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564335,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572650877,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564329,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572650850,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564324,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572650829,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564333,
+      "role": "platform"
+    },
+    {
+      "type": "way",
+      "ref": 1532296306,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1532296307,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1039564317,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "colour": "aqua",
+    "duration": "00:36:00",
+    "fee": "yes",
+    "from": "Ramwadi",
+    "interval": "00:10:00",
+    "interval:conditional": "00:07:30 @(Mo-Su,PH 08:00-11:00, Mo-Su,PH 16:00-20:00)",
+    "name": "Aqua Line: Ramwadi => Vanaz",
+    "name:en": "Aqua Line: Ramwadi => Vanaz",
+    "name:mr": "मार्गिका २ (रामवाडी => वनाझ)",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "opening_hours": "Mo-Su,PH 06:00-22:00",
+    "operator": "MahaMetro",
+    "public_transport:version": "2",
+    "ref": "2",
+    "reservation": "no",
+    "route": "subway",
+    "to": "Vanaz",
+    "type": "route",
+    "wikidata": "Q59155699",
+    "wikipedia": "en:Aqua Line (Pune Metro)"
+  }
+},
+{
+  "type": "relation",
+  "id": 13916710,
+  "members": [
+    {
+      "type": "node",
+      "ref": 5573167932,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564336,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 5573167997,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564328,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 5573167958,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564331,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 5573167970,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564323,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 5573167974,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564325,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 11097527724,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527719,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527723,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527721,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527715,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527714,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097527712,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11699340647,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11699340650,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1329349439,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 11699340653,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11699340494,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039564318,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1532296309,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1532296308,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1489080776,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "colour": "aqua",
+    "duration": "00:36:00",
+    "fee": "yes",
+    "from": "Vanaz",
+    "interval": "00:10:00",
+    "interval:conditional": "00:07:30 @(Mo-Su,PH 08:00-11:00, Mo-Su,PH 16:00-20:00)",
+    "name": "Aqua Line: Vanaz => Ramwadi",
+    "name:en": "Aqua Line: Vanaz => Ramwadi",
+    "name:mr": "मार्गिका २ (वनाझ => रामवाडी)",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "opening_hours": "Mo-Su,PH 06:00-22:00",
+    "operator": "MahaMetro",
+    "public_transport:version": "2",
+    "ref": "2",
+    "reservation": "no",
+    "route": "subway",
+    "to": "Ramwadi",
+    "type": "route",
+    "wikidata": "Q59155699",
+    "wikipedia": "en:Aqua Line (Pune Metro)"
+  }
+},
+{
+  "type": "relation",
+  "id": 13917122,
+  "members": [
+    {
+      "type": "node",
+      "ref": 12211960138,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 12211960102,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 5573156998,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097510273,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097510270,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13658400784,
+      "role": "inactive_stop"
+    },
+    {
+      "type": "way",
+      "ref": 1488580785,
+      "role": "inactive_platform"
+    },
+    {
+      "type": "node",
+      "ref": 13658400786,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1488780261,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 11098863084,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11098863102,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 9572921037,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039598122,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572921043,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039598132,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572921098,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039598138,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572921112,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039598134,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572921031,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039598131,
+      "role": "platform"
+    },
+    {
+      "type": "way",
+      "ref": 586112436,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1195996619,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483410306,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483410311,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1488780243,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1488780248,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1488780246,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1488780245,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1039598119,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "colour": "purple",
+    "duration": "00:34",
+    "fee": "yes",
+    "from": "Swargate",
+    "interval": "00:15",
+    "interval:conditional": "00:07 @(Mo-Su,PH 08:00-11:00; Mo-Su,PH 16:00-20:00)",
+    "name": "Purple Line: Swargate → PCMC Bhavan",
+    "name:mr": "मार्गिका १ (फुगेवाडी → पिंपरी-चिंचवड मनपा भवन)",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "opening_hours": "Mo-Su,PH 06:00-22:00",
+    "operator": "MahaMetro",
+    "public_transport:version": "2",
+    "ref": "1",
+    "reservation": "no",
+    "route": "subway",
+    "to": "PCMC Bhavan",
+    "type": "route",
+    "wikidata": "Q59155676",
+    "wikipedia": "en:Purple Line (Pune Metro)"
+  }
+},
+{
+  "type": "relation",
+  "id": 13917123,
+  "members": [
+    {
+      "type": "node",
+      "ref": 9572921032,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039598136,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572921040,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039598129,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572921115,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039598135,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572921062,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039598128,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 9572921058,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1039598127,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 11098847799,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11098847804,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13658400787,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1488780262,
+      "role": "platform"
+    },
+    {
+      "type": "node",
+      "ref": 13658400785,
+      "role": "inactive_stop"
+    },
+    {
+      "type": "way",
+      "ref": 1488580784,
+      "role": "inactive_platform"
+    },
+    {
+      "type": "node",
+      "ref": 11097510272,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 11097510275,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 12211960112,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 12211960101,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 12211960136,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 582851127,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1488780244,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1488780247,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1488780249,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1488780242,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483410312,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483410307,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1195996618,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1195664032,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "colour": "purple",
+    "duration": "00:25",
+    "fee": "yes",
+    "from": "PCMC Bhavan",
+    "interval": "00:15",
+    "interval:conditional": "00:10 @(Mo-Su,PH 08:00-11:00; Mo-Su,PH 16:00-20:00)",
+    "name": "Purple Line: PCMC Bhavan → Swargate",
+    "name:mr": "मार्गिका १ (पिंपरी-चिंचवड मनपा भवन → फुगेवाडी)",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "opening_hours": "Mo-Su,PH 07:00-22:00",
+    "operator": "MahaMetro",
+    "public_transport:version": "2",
+    "ref": "1",
+    "reservation": "no",
+    "route": "subway",
+    "to": "Swargate",
+    "type": "route",
+    "wikidata": "Q59155676",
+    "wikipedia": "en:Purple Line (Pune Metro)"
+  }
+},
+{
+  "type": "relation",
+  "id": 21871930,
+  "members": [
+    {
+      "type": "node",
+      "ref": 13577039160,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 14334230190,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 14334230187,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 14334230185,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 14334230183,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13588155956,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13589699498,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13589705425,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13595321503,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13595321529,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13595321555,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13595366541,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13595366534,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13602165643,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13602165684,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13602228823,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13602228861,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13605170902,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13605170945,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1575364866,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1479334635,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317364,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317363,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317361,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317360,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317368,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317369,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480738531,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480738528,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480945414,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480945411,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480945420,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480945418,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481226991,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481226988,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481571372,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481571375,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481571380,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481571381,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481769132,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481769129,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481769127,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481769125,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515760,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515761,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515765,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515766,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515771,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515769,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482521092,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482521089,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482521087,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482521086,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483339706,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483339705,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483339711,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483339709,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483352955,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483352953,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483352960,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483352957,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483767837,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483767839,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1575364865,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "colour": "#F91C91",
+    "from": "District Court Pune",
+    "name": "Pink Line: District Court Pune → Maan",
+    "name:en": "Pink Line: District Court Pune → Maan",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Pune Metropolitan Region Development Authority",
+    "operator:wikidata": "Q24948444",
+    "public_transport:version": "2",
+    "ref": "3",
+    "route": "subway",
+    "to": "Maan",
+    "type": "route",
+    "wikidata": "Q59155700",
+    "wikipedia": "en:Pink Line (Pune Metro)"
+  }
+},
+{
+  "type": "relation",
+  "id": 21872220,
+  "members": [
+    {
+      "type": "node",
+      "ref": 13605170921,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13605170903,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13602228857,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13602228827,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13602165689,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13602165640,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 5600783881,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13595366544,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 7609970260,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13142480942,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 10290675315,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 10290669201,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 10290669183,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 10060420565,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 14334230182,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 14334230184,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 14334230186,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 14334230189,
+      "role": "stop"
+    },
+    {
+      "type": "node",
+      "ref": 13570390363,
+      "role": "stop"
+    },
+    {
+      "type": "way",
+      "ref": 1575364864,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483767841,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483767838,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483767836,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483352959,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483352958,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483352954,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483352952,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483339710,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483339708,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483339704,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1483339703,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482521085,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482521090,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482521091,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482521084,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515770,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515768,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515764,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515763,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515759,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1482515758,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481769126,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1575023980,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481769130,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481769131,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481769124,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481571379,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481571378,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481571374,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481571373,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481226990,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1481226989,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480945417,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480945416,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480945413,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480945412,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480738530,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480738529,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317366,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317370,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317371,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317372,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317373,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317365,
+      "role": ""
+    },
+    {
+      "type": "way",
+      "ref": 1480317377,
+      "role": ""
+    }
+  ],
+  "tags": {
+    "colour": "#F91C91",
+    "from": "Maan",
+    "name": "Pink Line: Maan → District Court Pune",
+    "name:en": "Pink Line: Maan → District Court Pune",
+    "network": "Pune Metro",
+    "network:wikidata": "Q3595697",
+    "operator": "Pune Metropolitan Region Development Authority",
+    "operator:wikidata": "Q24948444",
+    "public_transport:version": "2",
+    "ref": "3",
+    "route": "subway",
+    "to": "District Court Pune",
+    "type": "route",
+    "wikidata": "Q59155700",
+    "wikipedia": "en:Pink Line (Pune Metro)"
+  }
+}
+
+  ]
+}

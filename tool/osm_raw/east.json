@@ -1,0 +1,2372 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-04T22:31:38Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 605257600,
+  "lat": 18.5024023,
+  "lon": 73.9276916,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Noble Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 637780421,
+  "lat": 18.5111660,
+  "lon": 73.9281550,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:country": "IN",
+    "addr:postcode": "411013",
+    "addr:state": "Maharashtra",
+    "addr:street": "Magarpatta Inner Circle",
+    "internet_access": "wired",
+    "name": "Magarpatta City Public School",
+    "phone": "+91 20 26814033",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 637811263,
+  "lat": 18.5146917,
+  "lon": 73.9321605,
+  "tags": {
+    "barrier": "gate",
+    "bicycle": "yes",
+    "foot": "yes",
+    "horse": "yes",
+    "motorcar": "yes",
+    "motorcycle": "yes",
+    "name": "Magarpatta City Main Gate"
+  }
+},
+{
+  "type": "node",
+  "id": 638385005,
+  "lat": 18.5085400,
+  "lon": 73.9295097,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:country": "IN",
+    "addr:postcode": "411013",
+    "addr:state": "Maharashtra",
+    "addr:street": "Mundwha Road",
+    "barrier": "gate",
+    "bicycle": "yes",
+    "foot": "yes",
+    "motorcar": "yes",
+    "motorcycle": "yes",
+    "name": "Magarpatta City South Gate"
+  }
+},
+{
+  "type": "node",
+  "id": 1430546445,
+  "lat": 18.5873004,
+  "lon": 73.7326382,
+  "tags": {
+    "building": "yes",
+    "name": "Wipro Phase 1"
+  }
+},
+{
+  "type": "node",
+  "id": 1883742271,
+  "lat": 18.5132392,
+  "lon": 73.8491157,
+  "tags": {
+    "addr:full": "727, Kumtekar Road, Opp. Sadishiv Post OfficePune, Pune 411030, India",
+    "amenity": "library",
+    "check_date": "2026-03-12",
+    "name": "The Phoenix Library"
+  }
+},
+{
+  "type": "node",
+  "id": 2006306826,
+  "lat": 18.4815680,
+  "lon": 73.9006330,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:country": "IN",
+    "addr:postcode": "411048",
+    "addr:state": "Maharashtra",
+    "addr:street": "Vitthal Rao Shivarkar Marg",
+    "amenity": "bus_station",
+    "building": "roof",
+    "highway": "bus_stop",
+    "name": "Indira Vasahat"
+  }
+},
+{
+  "type": "node",
+  "id": 2036485114,
+  "lat": 18.4848996,
+  "lon": 73.9004015,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:country": "IN",
+    "addr:postcode": "411018",
+    "addr:state": "Maharashtra",
+    "addr:street": "Vitthal Rao Shivarkar Marg",
+    "highway": "bus_stop",
+    "name": "Borde Nagar"
+  }
+},
+{
+  "type": "node",
+  "id": 2269713267,
+  "lat": 18.5145893,
+  "lon": 73.9321620,
+  "tags": {
+    "barrier": "gate",
+    "bicycle": "yes",
+    "foot": "yes",
+    "horse": "yes",
+    "motorcar": "yes",
+    "motorcycle": "yes",
+    "name": "Magarpatta City Main Gate"
+  }
+},
+{
+  "type": "node",
+  "id": 2269713268,
+  "lat": 18.5084653,
+  "lon": 73.9295007,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:country": "IN",
+    "addr:postcode": "411013",
+    "addr:state": "Maharashtra",
+    "addr:street": "Mundwha Road",
+    "barrier": "gate",
+    "bicycle": "yes",
+    "foot": "yes",
+    "motorcar": "yes",
+    "motorcycle": "yes",
+    "name": "Magarpatta City South Gate"
+  }
+},
+{
+  "type": "node",
+  "id": 2280623602,
+  "lat": 18.5007741,
+  "lon": 73.9379146,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Hadapsar",
+    "operator": "PMPML",
+    "place": "locality",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2476246471,
+  "lat": 18.5994315,
+  "lon": 73.7064876,
+  "tags": {
+    "name": "Infosys"
+  }
+},
+{
+  "type": "node",
+  "id": 2605766982,
+  "lat": 18.5975831,
+  "lon": 73.7092332,
+  "tags": {
+    "leisure": "park",
+    "name": "Infosys Cricket Ground"
+  }
+},
+{
+  "type": "node",
+  "id": 3257636965,
+  "lat": 18.5180549,
+  "lon": 73.9426459,
+  "tags": {
+    "name": "Amanora Lake"
+  }
+},
+{
+  "type": "node",
+  "id": 3476057893,
+  "lat": 18.5144797,
+  "lon": 73.9242753,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "highway": "bus_stop",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3686791977,
+  "lat": 18.5548956,
+  "lon": 73.8899727,
+  "tags": {
+    "bus": "yes",
+    "covered": "yes",
+    "highway": "bus_stop",
+    "name": "Sales Tax Office",
+    "operator": "PMPML",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4082974366,
+  "lat": 18.5529286,
+  "lon": 73.9493213,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "411014",
+    "addr:street": "Kharadi",
+    "name": "World Trade Center"
+  }
+},
+{
+  "type": "node",
+  "id": 5518839853,
+  "lat": 18.5812491,
+  "lon": 73.6844314,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "411057",
+    "addr:street": "Sahyadri Park, Tata Consultancy Services",
+    "alt_name": "Tata Consultancy Services Sahyadri Park Sahyadri park;Sahyadri park",
+    "alt_name:mr": "सह्याद्री पार्क;टाटा कन्सल्टन्सी सर्व्हिसेस",
+    "check_date": "2022-09-08",
+    "name": "TCS Sahyadri Park",
+    "name:en": "TCS Sahyadri Park",
+    "name:mr": "टीसीएस सह्याद्री पार्क",
+    "office": "consulting",
+    "website": "https://www.tcs.com",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5518855982,
+  "lat": 18.5940112,
+  "lon": 73.7080573,
+  "tags": {
+    "name": "Infosys Technologies Pvt Ltd",
+    "office": "it"
+  }
+},
+{
+  "type": "node",
+  "id": 5613507622,
+  "lat": 18.5654818,
+  "lon": 73.9440402,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Janak Baba Dargah",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 5771102639,
+  "lat": 18.5475255,
+  "lon": 73.7911239,
+  "tags": {
+    "name": "Wipro",
+    "shop": "electronics"
+  }
+},
+{
+  "type": "node",
+  "id": 5877089573,
+  "lat": 18.5949711,
+  "lon": 73.6886975,
+  "tags": {
+    "name": "Cognizant",
+    "name:en": "Cognizant",
+    "name:mr": "कॉग्निझंट",
+    "office": "it",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "website": "https://www.cognizant.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5971171640,
+  "lat": 18.5758529,
+  "lon": 73.7421553,
+  "tags": {
+    "name": "blue ridge golf coarse"
+  }
+},
+{
+  "type": "node",
+  "id": 6113604705,
+  "lat": 18.5718879,
+  "lon": 73.7811106,
+  "tags": {
+    "healthcare": "laboratory",
+    "name": "Phoenix Polyclinic and Diagnostics",
+    "name:mr": "फिनिक्स पॉलिक्लिनिक आणि डायग्नॉस्टिक्स"
+  }
+},
+{
+  "type": "node",
+  "id": 6113604707,
+  "lat": 18.5719368,
+  "lon": 73.7811099,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Phoenix Pharmacy",
+    "name:mr": "फिनिक्स फार्मसी"
+  }
+},
+{
+  "type": "node",
+  "id": 6168664138,
+  "lat": 18.5360173,
+  "lon": 73.8804387,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7053870877,
+  "lat": 18.6047183,
+  "lon": 73.7761981,
+  "tags": {
+    "addr:district": "Pune",
+    "addr:full": "Kalewadi Phata, Opp Rhythm Society, Thergaon",
+    "addr:postcode": "411039",
+    "addr:state": "Maharashtra",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Phoenix Hospital, Pune",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 8261201805,
+  "lat": 18.5092447,
+  "lon": 73.7901737,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:housenumber": "203",
+    "addr:postcode": "411038",
+    "addr:street": "Raj Path",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "Minimal_Invasive_Spine_Surgery;Orthopedic",
+    "level": "2",
+    "name": "Orthopedic Spine Surgeon ,Dr Uday Pote",
+    "website": "https://www.drudaypote.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 8261225066,
+  "lat": 18.5350826,
+  "lon": 73.8795819,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "41101",
+    "addr:street": "Ruby hall clinic 40,sasoon",
+    "amenity": "clinic",
+    "check_date": "2026-03-10",
+    "healthcare": "clinic",
+    "healthcare:speciality": "Surgeon_&_Uro-Oncologist",
+    "name": "Robotic, Laparoscopic Uro-Surgeon",
+    "website": "https://www.roboticsurgeonpune.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8266542196,
+  "lat": 18.5689702,
+  "lon": 73.9071595,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "411014",
+    "addr:street": "Poona Superspeciality Clinic, Viman Nagar",
+    "amenity": "clinic",
+    "check_date": "2026-03-11",
+    "healthcare": "clinic",
+    "healthcare:speciality": "Surgical_Oncologist",
+    "name": "Dr Sanket Bankar - oncosurgeon",
+    "website": "https://www.oncosurgeonpune.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 8375570707,
+  "lat": 18.5199427,
+  "lon": 73.8721146,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "411011",
+    "addr:street": "SPINE CLINIC .Block No. -18, '\"B\"\" Wing, 3rd Floor,, MITTAL COURT,Near Shantai Hotel, Rastapeeth",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "spine;Spine_Specialist",
+    "name": "Partly cloudy Dr. Sanjay Patil | Spine Surgeon",
+    "opening_hours": "Mo-Su 10:00-22:00",
+    "website": "https://spinespecialistpune.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 9158173333,
+  "lat": 18.5040531,
+  "lon": 73.9309888,
+  "tags": {
+    "addr:city": "Hadapsar, Pune,Maharashtra, India",
+    "addr:housenumber": "1st Floor",
+    "addr:postcode": "411028",
+    "addr:street": "Gandharva Capital, Behind Sahayadri Hospital, Bhosale Nagar",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "orthopaedic_surgeon",
+    "name": "Dr.Sampat Dumbre Patil, orthopaedic surgeon",
+    "website": "https://www.drsampatdumbrepatil.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 9350842858,
+  "lat": 18.5731845,
+  "lon": 73.8813476,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "name": "Vishrantwadi",
+    "network": "PMPML",
+    "operator": "PMPML",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9644737055,
+  "lat": 18.5617384,
+  "lon": 73.8966809,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Maharashtra Housing Board Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 9644749116,
+  "lat": 18.5632318,
+  "lon": 73.8931842,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Nagpurchawl Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10573065884,
+  "lat": 18.5785270,
+  "lon": 73.7385509,
+  "tags": {
+    "amenity": "atm",
+    "brand": "ICICI Bank",
+    "brand:wikidata": "Q1653258",
+    "name": "ICICI Bank Blue ridge",
+    "operator": "ICICI Bank",
+    "operator:wikidata": "Q1653258",
+    "short_name": "ICICI"
+  }
+},
+{
+  "type": "node",
+  "id": 10692466476,
+  "lat": 18.5790988,
+  "lon": 73.7368424,
+  "tags": {
+    "addr:city": "Hidjawadi, Pune",
+    "addr:housenumber": "S.No.173,",
+    "addr:postcode": "411057",
+    "addr:street": "Blue Ridge Approach Road",
+    "name": "Blue Ridge Qubix",
+    "office": "company",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "phone": "020 3980 3980",
+    "website": "http://www.blueridge.in/sez.htm"
+  }
+},
+{
+  "type": "node",
+  "id": 10692524033,
+  "lat": 18.5820109,
+  "lon": 73.7356000,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "411057",
+    "addr:street": "Blue Ridge Road, Phase 1",
+    "name": "Persistent Systems Ramanujan",
+    "office": "company",
+    "opening_hours": "Mo-Sa 08:00-18:00",
+    "website": "https://www.persistent.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10716143082,
+  "lat": 18.5994733,
+  "lon": 73.7189781,
+  "tags": {
+    "name": "Wipro Technologies Ltd",
+    "office": "company"
+  }
+},
+{
+  "type": "node",
+  "id": 10716161255,
+  "lat": 18.6000374,
+  "lon": 73.7175124,
+  "tags": {
+    "leisure": "pitch",
+    "name": "Tennis Court, Wipro Technologies",
+    "sport": "tennis"
+  }
+},
+{
+  "type": "node",
+  "id": 10720387285,
+  "lat": 18.5875218,
+  "lon": 73.6960587,
+  "tags": {
+    "name": "Cognizant Quadron Campus",
+    "office": "it"
+  }
+},
+{
+  "type": "node",
+  "id": 10720387384,
+  "lat": 18.5970284,
+  "lon": 73.7169436,
+  "tags": {
+    "name": "Infosys MLPL2",
+    "office": "company"
+  }
+},
+{
+  "type": "node",
+  "id": 10721277253,
+  "lat": 18.5962338,
+  "lon": 73.6885269,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Cognizant Cafeteria"
+  }
+},
+{
+  "type": "node",
+  "id": 10721510229,
+  "lat": 18.5844969,
+  "lon": 73.6879642,
+  "tags": {
+    "alt_name": "Sahyadri Park 2;SP2;TCS SP2",
+    "alt_name:mr": "सह्याद्री पार्क २;एसपी २;टीसीएस एसपी २",
+    "name": "TCS Sahyadri Park 2",
+    "name:mr": "टीसीएस सह्याद्री पार्क २",
+    "office": "it"
+  }
+},
+{
+  "type": "node",
+  "id": 10725321299,
+  "lat": 18.5816203,
+  "lon": 73.7365685,
+  "tags": {
+    "name": "Blue Ridge Sales Office",
+    "office": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11336819127,
+  "lat": 18.5782456,
+  "lon": 73.7374644,
+  "tags": {
+    "name": "Blue Ridge Town",
+    "place": "neighbourhood",
+    "postal_code": "411057",
+    "source": "https://www.data.gov.in/resource/all-india-pincode-directory-till-last-month"
+  }
+},
+{
+  "type": "node",
+  "id": 11336819152,
+  "lat": 18.5796058,
+  "lon": 73.7377777,
+  "tags": {
+    "name": "Persistent Systems",
+    "name:en": "Persistent Systems",
+    "office": "it"
+  }
+},
+{
+  "type": "node",
+  "id": 11832252042,
+  "lat": 18.5095020,
+  "lon": 73.9295980,
+  "tags": {
+    "addr:full": "1st Floor, Cosmos Club House I , Next to Destination Centre, Magarpatta City, Pune, Maharashtra 411013",
+    "amenity": "library",
+    "name": "Just Books, Magarpatta City"
+  }
+},
+{
+  "type": "node",
+  "id": 11832252045,
+  "lat": 18.5132769,
+  "lon": 73.8490851,
+  "tags": {
+    "addr:full": "727, Kumthekar Road, Sadashiv Peth, Opposite Sadashiv Post Off, Sadashiv Peth, Pune, Maharashtra 411030",
+    "amenity": "library",
+    "check_date": "2026-03-12",
+    "name": "Phoenix Library"
+  }
+},
+{
+  "type": "node",
+  "id": 12048752662,
+  "lat": 18.5644520,
+  "lon": 73.9145393,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:housenumber": "Survey No - 206/2, CTS No. 78 to 85 Viman Nagar, Lohegaon, Pune, Maharashtra 411014",
+    "name": "Panchshil Business Park - Tower B",
+    "office": "company"
+  }
+},
+{
+  "type": "node",
+  "id": 12048805499,
+  "lat": 18.5643174,
+  "lon": 73.9178322,
+  "tags": {
+    "addr:city": "Pune-Maharashtra",
+    "addr:housenumber": "Survey No - 206/2, CTS No. 78 to 85 Viman Nagar, Lohegaon, Pune, Maharashtra 411014",
+    "addr:postcode": "411014",
+    "addr:street": "Viman Nagar Road",
+    "name": "Panchshil Business Park - Tower A",
+    "office": "company"
+  }
+},
+{
+  "type": "node",
+  "id": 13380390309,
+  "lat": 18.5491971,
+  "lon": 73.9439364,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:postcode": "411014",
+    "addr:street": "Kharadi South Main Road",
+    "name": "Eon Gyanankur English School",
+    "office": "educational_institution",
+    "opening_hours": "Mo-Fr 09:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 13382589986,
+  "lat": 18.5587678,
+  "lon": 73.9124845,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13577621813,
+  "lat": 18.4843203,
+  "lon": 73.9532582,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Bhekrainagar Depot",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13577621814,
+  "lat": 18.4878810,
+  "lon": 73.9518451,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ganganagar Saswad Road",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13577621815,
+  "lat": 18.4879509,
+  "lon": 73.9515801,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ganganagar Saswad Road",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13577621816,
+  "lat": 18.4893616,
+  "lon": 73.9505071,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "IBM",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13577621817,
+  "lat": 18.4894438,
+  "lon": 73.9506412,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "IBM",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13577621818,
+  "lat": 18.4914355,
+  "lon": 73.9489198,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Satyapuram / Tukai Darshan",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13577621819,
+  "lat": 18.4914120,
+  "lon": 73.9491227,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Satyapuram / Tukai Darshan",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13755228771,
+  "lat": 18.5546924,
+  "lon": 73.9053075,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ramwadi Jakat Naka",
+    "name:en": "Ramwadi Jakat Naka",
+    "name:mr": "रामवाडी जकात नाका",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13878523101,
+  "lat": 18.5467491,
+  "lon": 73.9213289,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "lit": "yes",
+    "name": "Dutt Mandir Bus Stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13878531103,
+  "lat": 18.5495366,
+  "lon": 73.9185536,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Matchwell Company Bus Stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13880509101,
+  "lat": 18.5536867,
+  "lon": 73.9162903,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Sainakwadi Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13880509102,
+  "lat": 18.5545800,
+  "lon": 73.9151670,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Vrundavan Bus Stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 13880509201,
+  "lat": 18.5583818,
+  "lon": 73.9115193,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Wadgaon Sheri Phata Bus Stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 13880514802,
+  "lat": 18.5458133,
+  "lon": 73.8892630,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "highway": "bus_stop",
+    "name": "Gunjan Corner Bus Stop",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13880516801,
+  "lat": 18.5480153,
+  "lon": 73.8921166,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Wadia Bungla",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13884413402,
+  "lat": 18.5435268,
+  "lon": 73.9230756,
+  "tags": {
+    "highway": "bus_stop",
+    "name": "Wadgaon Sheri Last Stop",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13884425001,
+  "lat": 18.5576290,
+  "lon": 73.9097120,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Ramwadi Gaon",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13887242001,
+  "lat": 18.5517194,
+  "lon": 73.8958911,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Shastri Nagar Nagar Road",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 14017739061,
+  "lat": 18.5201400,
+  "lon": 73.9311700,
+  "tags": {
+    "amenity": "police",
+    "name": "Magarpatta City Police Station"
+  }
+},
+{
+  "type": "node",
+  "id": 14017754255,
+  "lat": 18.5189521,
+  "lon": 73.9316777,
+  "tags": {
+    "name": "Seasons Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 14143951386,
+  "lat": 18.5057106,
+  "lon": 73.9269091,
+  "tags": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:postcode": "411013",
+    "addr:street": "Dr Zirpe's Liver Pancreas Gall bladder Clinic, near knee clinic, opp. to Noble Hospital, North Hadapsar",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "consultant_liver_transplant;_pancrease_and_hpb_surgeon",
+    "name": "Dr. Dinesh Zirpe | Liver Transplant | Pancreatic & Gall bladder specialist Surgeon",
+    "website": "https://www.liverspecialistpune.in/#home"
+  }
+},
+{
+  "type": "node",
+  "id": 14170420969,
+  "lat": 18.5533543,
+  "lon": 73.8989438,
+  "tags": {
+    "addr:city": "Yerawada",
+    "addr:district": "Pune",
+    "addr:postcode": "411006",
+    "addr:street": "Pune - Nagar Rd, opp. AGA KHAN PALACE, Hermes Heritage Society Phase 1, Shastrinagar",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "consultant_surgical_oncologist_&_laparoscopic_surgeon",
+    "name": "Dr. Rahul Pavshere | Oncosurgeon in Yerwada",
+    "website": "https://www.oncosurgeonpune.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 14174202080,
+  "lat": 18.6027069,
+  "lon": 73.7647440,
+  "tags": {
+    "addr:city": "Wakad",
+    "addr:district": "Pune",
+    "addr:postcode": "411057",
+    "addr:street": "201' Cubes commercial complex, 2nd Floor Ira Women's Clinic, Datta Mandir Rd, above Apricot Hotel,",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "consultant_gynaecologist_and_laparoscopic_surgeon",
+    "name": "Dr Rahul Chavan | Gynaecologist and Laparoscopic Surgeon Wakad | Ira Women's Clinic",
+    "website": "https://www.drrahulchavan.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 14293313270,
+  "lat": 18.5513935,
+  "lon": 73.9388742,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 53348560,
+  "center": {
+    "lat": 18.5878112,
+    "lon": 73.7350784
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Infosys I",
+    "name:mr": "इन्फोसिस 1"
+  }
+},
+{
+  "type": "way",
+  "id": 107670311,
+  "center": {
+    "lat": 18.5600331,
+    "lon": 73.9110127
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Weikfield IT Park"
+  }
+},
+{
+  "type": "way",
+  "id": 121898092,
+  "center": {
+    "lat": 18.5071803,
+    "lon": 73.8342831
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Persistent Systems"
+  }
+},
+{
+  "type": "way",
+  "id": 168802447,
+  "center": {
+    "lat": 18.5505631,
+    "lon": 73.9502586
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "EON Free Zone"
+  }
+},
+{
+  "type": "way",
+  "id": 168802450,
+  "center": {
+    "lat": 18.5503036,
+    "lon": 73.9518149
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "EON Free Zone"
+  }
+},
+{
+  "type": "way",
+  "id": 168802454,
+  "center": {
+    "lat": 18.5518366,
+    "lon": 73.9519038
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "EON Free Zone"
+  }
+},
+{
+  "type": "way",
+  "id": 169256025,
+  "center": {
+    "lat": 18.5620956,
+    "lon": 73.9167335
+  },
+  "tags": {
+    "addr:city": "Pune",
+    "addr:housenumber": "207",
+    "addr:postcode": "411014",
+    "addr:street": "Viman Nagar Road",
+    "alt_name": "Phoenix Marketcity",
+    "alt_name:en": "Phoenix Marketcity",
+    "alt_name:mr": "फिनिक्स मार्केट सिटी",
+    "building": "retail",
+    "check_date": "2026-03-09",
+    "contact:facebook": "https://www.facebook.com/@PhoenixAvenueOfStars",
+    "name": "Phoenix Avenue of Stars",
+    "name:en": "Phoenix Avenue of Stars",
+    "name:mr": "फिनिक्स ॲव्हेन्यू ऑफ स्टार्स",
+    "opening_hours": "Mo-Su 11:00-21:30",
+    "phone": "+91 020 6689 0085",
+    "shop": "mall",
+    "source": "local knowledge;survey",
+    "website": "https://www.phoenixmarketcity.com/pune",
+    "wikidata": "Q24091457",
+    "wikimedia_commons": "Category:Phoenix Marketcity (Pune)",
+    "wikipedia": "en:Phoenix Marketcity (Pune)"
+  }
+},
+{
+  "type": "way",
+  "id": 206485491,
+  "center": {
+    "lat": 18.5974298,
+    "lon": 73.7112834
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Infosys Phase 2"
+  }
+},
+{
+  "type": "way",
+  "id": 206485494,
+  "center": {
+    "lat": 18.5997180,
+    "lon": 73.7182928
+  },
+  "tags": {
+    "alt_name": "Wipro Phase 2",
+    "alt_name:en": "Wipro Phase 2",
+    "landuse": "commercial",
+    "name": "Wipro Technologies"
+  }
+},
+{
+  "type": "way",
+  "id": 206486836,
+  "center": {
+    "lat": 18.5806567,
+    "lon": 73.6837243
+  },
+  "tags": {
+    "alt_name": "Sahyadri Park;Tata Consultancy Services;TCS;TCS SP",
+    "alt_name:mr": "सह्याद्री पार्क;टाटा कन्सल्टन्सी सर्व्हिसेस;टीसीएस;टीसीएस एसपी",
+    "landuse": "commercial",
+    "name": "TCS Sahyadri Park",
+    "name:en": "TCS Sahyadri Park",
+    "name:mr": "टीसीएस सह्याद्री पार्क"
+  }
+},
+{
+  "type": "way",
+  "id": 206486840,
+  "center": {
+    "lat": 18.5776129,
+    "lon": 73.7387600
+  },
+  "tags": {
+    "admin_level": "9",
+    "boundary": "administrative",
+    "name": "Blue Ridge SEZ",
+    "name:mr": "ब्लू रिज एसइझेड"
+  }
+},
+{
+  "type": "way",
+  "id": 206530452,
+  "center": {
+    "lat": 18.5514110,
+    "lon": 73.9508517
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "EON Free Zone"
+  }
+},
+{
+  "type": "way",
+  "id": 215586292,
+  "center": {
+    "lat": 18.5198377,
+    "lon": 73.9931619
+  },
+  "tags": {
+    "cables": "6",
+    "name": "220 KV Theur magarpatta",
+    "power": "line",
+    "voltage": "220000"
+  }
+},
+{
+  "type": "way",
+  "id": 215586305,
+  "center": {
+    "lat": 18.5228348,
+    "lon": 73.9373804
+  },
+  "tags": {
+    "name": "220 KV Magarpatta ss",
+    "power": "substation",
+    "voltage": "220000"
+  }
+},
+{
+  "type": "way",
+  "id": 217659258,
+  "center": {
+    "lat": 18.5146832,
+    "lon": 73.9307089
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "Magarpatta Circle"
+  }
+},
+{
+  "type": "way",
+  "id": 218691425,
+  "center": {
+    "lat": 18.5643315,
+    "lon": 73.9160496
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Panchshil Business Park"
+  }
+},
+{
+  "type": "way",
+  "id": 221914626,
+  "center": {
+    "lat": 18.4557115,
+    "lon": 73.9433382
+  },
+  "tags": {
+    "cables": "6",
+    "name": "220 KV Phursungi to Magarpatta n Jejury",
+    "power": "line",
+    "voltage": "220000"
+  }
+},
+{
+  "type": "way",
+  "id": 224711846,
+  "center": {
+    "lat": 18.5186409,
+    "lon": 73.9352310
+  },
+  "tags": {
+    "addr:postcode": "411028",
+    "building": "yes",
+    "building:levels": "3",
+    "indoor:level": "0",
+    "name": "Amanora Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 224711847,
+  "center": {
+    "lat": 18.5186533,
+    "lon": 73.9351156
+  },
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "411028",
+    "addr:street": "Mundhwa Road",
+    "landuse": "retail",
+    "name": "Amanora Town Centre",
+    "phone": "020-67267888",
+    "shop": "mall",
+    "website": "https://amanora.com/towncentre",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 239337239,
+  "center": {
+    "lat": 18.5196097,
+    "lon": 73.9296652
+  },
+  "tags": {
+    "building": "warehouse",
+    "building:levels": "9",
+    "name": "Seasons Mall",
+    "website": "https://seasonsmall.in/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 239840630,
+  "center": {
+    "lat": 18.5825110,
+    "lon": 73.6875369
+  },
+  "tags": {
+    "landuse": "grass",
+    "name": "TCS Circle",
+    "name:en": "TCS Circle",
+    "name:hi": "टीसीएस सर्कल",
+    "name:mr": "टीसीएस सर्कल"
+  }
+},
+{
+  "type": "way",
+  "id": 239840636,
+  "center": {
+    "lat": 18.5860298,
+    "lon": 73.7336987
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "Infosys Circle Phase 1 Hinjawadi",
+    "name:mr": "इन्फोसिस वर्तुळ"
+  }
+},
+{
+  "type": "way",
+  "id": 243776644,
+  "center": {
+    "lat": 18.5529266,
+    "lon": 73.9508378
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "EON Free Zone"
+  }
+},
+{
+  "type": "way",
+  "id": 251469131,
+  "center": {
+    "lat": 18.5192562,
+    "lon": 73.9312745
+  },
+  "tags": {
+    "addr:city": "Magarpatta City",
+    "addr:postcode": "411013",
+    "addr:street": "Kharadi Bypass",
+    "landuse": "commercial",
+    "name": "Seasons Mall",
+    "phone": "+91 20 67224000",
+    "website": "https://seasonsmall.in/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 256431160,
+  "center": {
+    "lat": 18.5185907,
+    "lon": 73.9398788
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "Amanora Bowl"
+  }
+},
+{
+  "type": "way",
+  "id": 256713948,
+  "center": {
+    "lat": 18.5295310,
+    "lon": 73.8290164
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "Bhagirath Persistent System Ltd",
+    "website": "https://www.persistentsys.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 257626683,
+  "center": {
+    "lat": 18.5616343,
+    "lon": 73.8839347
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Commerzone",
+    "name:mr": "कॉमर्झोन"
+  }
+},
+{
+  "type": "way",
+  "id": 260316662,
+  "center": {
+    "lat": 18.5513041,
+    "lon": 73.8904318
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Business Bay",
+    "name:mr": "बिझनेस बे"
+  }
+},
+{
+  "type": "way",
+  "id": 337514648,
+  "center": {
+    "lat": 18.5178844,
+    "lon": 73.9415332
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "Amanora Club House"
+  }
+},
+{
+  "type": "way",
+  "id": 359478006,
+  "center": {
+    "lat": 18.6091044,
+    "lon": 73.7483961
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Eon The Ecotel"
+  }
+},
+{
+  "type": "way",
+  "id": 359537074,
+  "center": {
+    "lat": 18.5842873,
+    "lon": 73.7344129
+  },
+  "tags": {
+    "building": "yes",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Cognizant%27s_Delivery_Center_in_Pune-_Hinjewadi.jpg",
+    "industrial": "software",
+    "name": "Cognizant",
+    "office": "it"
+  }
+},
+{
+  "type": "way",
+  "id": 359537088,
+  "center": {
+    "lat": 18.5831786,
+    "lon": 73.7332672
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Cognizant Technology Solutions",
+    "office": "it"
+  }
+},
+{
+  "type": "way",
+  "id": 359720333,
+  "center": {
+    "lat": 18.5513089,
+    "lon": 73.7742610
+  },
+  "tags": {
+    "addr:street": "Yogi Park / Girme Park road",
+    "building": "apartments",
+    "name": "Peony Housing Society"
+  }
+},
+{
+  "type": "way",
+  "id": 359942630,
+  "center": {
+    "lat": 18.5130659,
+    "lon": 73.9335200
+  },
+  "tags": {
+    "building": "yes",
+    "name": "TCS quadra"
+  }
+},
+{
+  "type": "way",
+  "id": 359969704,
+  "center": {
+    "lat": 18.5169315,
+    "lon": 73.9468725
+  },
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "411028",
+    "building": "yes",
+    "building:levels": "29",
+    "name": "Amanora Future Towers"
+  }
+},
+{
+  "type": "way",
+  "id": 360307159,
+  "center": {
+    "lat": 18.5528453,
+    "lon": 73.9492404
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "World Trade Center Tower 1"
+  }
+},
+{
+  "type": "way",
+  "id": 385516214,
+  "center": {
+    "lat": 18.5957218,
+    "lon": 73.6878656
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Cognizant",
+    "name:en": "Cognizant",
+    "name:mr": "कॉग्निझंट"
+  }
+},
+{
+  "type": "way",
+  "id": 469322847,
+  "center": {
+    "lat": 18.5111511,
+    "lon": 73.9273805
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Magarpatta City School Ground"
+  }
+},
+{
+  "type": "way",
+  "id": 469810015,
+  "center": {
+    "lat": 18.5179465,
+    "lon": 73.9426556
+  },
+  "tags": {
+    "name": "amanora lake",
+    "natural": "water",
+    "water": "pond"
+  }
+},
+{
+  "type": "way",
+  "id": 469810388,
+  "center": {
+    "lat": 18.5177667,
+    "lon": 73.9436755
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Amanora"
+  }
+},
+{
+  "type": "way",
+  "id": 632390792,
+  "center": {
+    "lat": 18.5779733,
+    "lon": 73.7388653
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 10"
+  }
+},
+{
+  "type": "way",
+  "id": 632390793,
+  "center": {
+    "lat": 18.5775560,
+    "lon": 73.7405481
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 13"
+  }
+},
+{
+  "type": "way",
+  "id": 632390794,
+  "center": {
+    "lat": 18.5775659,
+    "lon": 73.7375627
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 8"
+  }
+},
+{
+  "type": "way",
+  "id": 632390795,
+  "center": {
+    "lat": 18.5762606,
+    "lon": 73.7377700
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 5"
+  }
+},
+{
+  "type": "way",
+  "id": 632390796,
+  "center": {
+    "lat": 18.5757373,
+    "lon": 73.7378910
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 4"
+  }
+},
+{
+  "type": "way",
+  "id": 632390797,
+  "center": {
+    "lat": 18.5745829,
+    "lon": 73.7381491
+  },
+  "tags": {
+    "building": "apartments",
+    "height": "125",
+    "name": "Blue Ridge Tower 1"
+  }
+},
+{
+  "type": "way",
+  "id": 632390798,
+  "center": {
+    "lat": 18.5750066,
+    "lon": 73.7409532
+  },
+  "tags": {
+    "building": "apartments",
+    "height": "125",
+    "name": "Blue Ridge Tower 22 & 23"
+  }
+},
+{
+  "type": "way",
+  "id": 632390799,
+  "center": {
+    "lat": 18.5752199,
+    "lon": 73.7416991
+  },
+  "tags": {
+    "building": "apartments",
+    "height": "125",
+    "name": "Blue Ridge Tower 20 & 21"
+  }
+},
+{
+  "type": "way",
+  "id": 632390800,
+  "center": {
+    "lat": 18.5762176,
+    "lon": 73.7400380
+  },
+  "tags": {
+    "addr:city": "Pimpri-Chinchwad",
+    "addr:housenumber": "411057",
+    "addr:postcode": "411057",
+    "addr:street": "Blue Ridge Town Phase 1",
+    "leisure": "golf_course",
+    "name": "Blue Ridge Golf Course",
+    "name:mr": "ब्लू रिज गोल्फ मैदान",
+    "opening_hours": "Mo-Su 09:00-18:00",
+    "sport": "golf",
+    "website": "https://www.pscl.in/blue-ridge/golf-club/"
+  }
+},
+{
+  "type": "way",
+  "id": 632458565,
+  "center": {
+    "lat": 18.5506998,
+    "lon": 73.9479830
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "World Trade Center Tower 4"
+  }
+},
+{
+  "type": "way",
+  "id": 632458566,
+  "center": {
+    "lat": 18.5518978,
+    "lon": 73.9481560
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "World Trade Center Tower 3"
+  }
+},
+{
+  "type": "way",
+  "id": 632458567,
+  "center": {
+    "lat": 18.5531442,
+    "lon": 73.9482784
+  },
+  "tags": {
+    "building": "commercial",
+    "name": "World Trade Center Tower 2"
+  }
+},
+{
+  "type": "way",
+  "id": 638203025,
+  "center": {
+    "lat": 18.5866172,
+    "lon": 73.6968002
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Quadron Garden1"
+  }
+},
+{
+  "type": "way",
+  "id": 638203026,
+  "center": {
+    "lat": 18.5861215,
+    "lon": 73.6969297
+  },
+  "tags": {
+    "leisure": "park",
+    "name": "Quadron Garden 2"
+  }
+},
+{
+  "type": "way",
+  "id": 693758418,
+  "center": {
+    "lat": 18.5979989,
+    "lon": 73.7845963
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Leon Orbit"
+  }
+},
+{
+  "type": "way",
+  "id": 737067040,
+  "center": {
+    "lat": 18.5863338,
+    "lon": 73.7349775
+  },
+  "tags": {
+    "access": "yes",
+    "leisure": "garden",
+    "name": "InfosysPhase 1 Garden",
+    "operator": "Infosys"
+  }
+},
+{
+  "type": "way",
+  "id": 769804064,
+  "center": {
+    "lat": 18.5493639,
+    "lon": 73.9483406
+  },
+  "tags": {
+    "addr:postcode": "411 014",
+    "building": "commercial",
+    "building:levels": "11",
+    "name": "World Trade Center Tower 5"
+  }
+},
+{
+  "type": "way",
+  "id": 788224218,
+  "center": {
+    "lat": 18.5969282,
+    "lon": 73.7186598
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "Wipro Circle",
+    "name:en": "Wipro Circle",
+    "name:hi": "विप्रो सर्कल",
+    "name:mr": "विप्रो सर्कल"
+  }
+},
+{
+  "type": "way",
+  "id": 788224219,
+  "center": {
+    "lat": 18.5935169,
+    "lon": 73.7078943
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "Infosys Circle",
+    "name:en": "Infosys Circle",
+    "name:hi": "इन्फोसिस सर्कल",
+    "name:mr": "इन्फोसिस सर्कल"
+  }
+},
+{
+  "type": "way",
+  "id": 789646301,
+  "center": {
+    "lat": 18.5945781,
+    "lon": 73.6899466
+  },
+  "tags": {
+    "leisure": "garden",
+    "name": "Cognizant Circle"
+  }
+},
+{
+  "type": "way",
+  "id": 789683150,
+  "center": {
+    "lat": 18.5783161,
+    "lon": 73.7415696
+  },
+  "tags": {
+    "leisure": "pitch",
+    "name": "Blue Ridge Cricket Ground",
+    "sport": "cricket"
+  }
+},
+{
+  "type": "way",
+  "id": 789683151,
+  "center": {
+    "lat": 18.5753800,
+    "lon": 73.7424474
+  },
+  "tags": {
+    "building": "apartments",
+    "height": "125",
+    "name": "Blue Ridge Tower 18 & 19"
+  }
+},
+{
+  "type": "way",
+  "id": 789683157,
+  "center": {
+    "lat": 18.5784314,
+    "lon": 73.7371758
+  },
+  "tags": {
+    "amenity": "fountain",
+    "fountain": "water",
+    "name": "Blue Ridge Chowk"
+  }
+},
+{
+  "type": "way",
+  "id": 789683158,
+  "center": {
+    "lat": 18.5815518,
+    "lon": 73.7363577
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Blue Ridge"
+  }
+},
+{
+  "type": "way",
+  "id": 831244668,
+  "center": {
+    "lat": 18.5229896,
+    "lon": 73.9483004
+  },
+  "tags": {
+    "description": "Beautiful park",
+    "leisure": "park",
+    "name": "Amanora Victory Park"
+  }
+},
+{
+  "type": "way",
+  "id": 901916049,
+  "center": {
+    "lat": 18.5622307,
+    "lon": 73.9559470
+  },
+  "tags": {
+    "amenity": "school",
+    "check_date": "2026-03-12",
+    "isced:level": "2",
+    "name": "Phoenix World School"
+  }
+},
+{
+  "type": "way",
+  "id": 902195274,
+  "center": {
+    "lat": 18.5524663,
+    "lon": 73.9543877
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "EON Phase 2"
+  }
+},
+{
+  "type": "way",
+  "id": 910011832,
+  "center": {
+    "lat": 18.5157375,
+    "lon": 73.9460285
+  },
+  "tags": {
+    "club": "sport",
+    "name": "Amanora Sports Arena"
+  }
+},
+{
+  "type": "way",
+  "id": 1041857745,
+  "center": {
+    "lat": 18.5762130,
+    "lon": 73.7400033
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Blue Ridge",
+    "name:mr": "ब्लू रिज"
+  }
+},
+{
+  "type": "way",
+  "id": 1041857746,
+  "center": {
+    "lat": 18.5871698,
+    "lon": 73.6964598
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Embassy Quadron",
+    "operator": "Embassy Group"
+  }
+},
+{
+  "type": "way",
+  "id": 1068673196,
+  "center": {
+    "lat": 18.5754523,
+    "lon": 73.7379219
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 3"
+  }
+},
+{
+  "type": "way",
+  "id": 1068673197,
+  "center": {
+    "lat": 18.5779082,
+    "lon": 73.7402747
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 12"
+  }
+},
+{
+  "type": "way",
+  "id": 1068673198,
+  "center": {
+    "lat": 18.5772752,
+    "lon": 73.7376384
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 7"
+  }
+},
+{
+  "type": "way",
+  "id": 1068673199,
+  "center": {
+    "lat": 18.5748737,
+    "lon": 73.7379952
+  },
+  "tags": {
+    "building": "apartments",
+    "height": "125",
+    "name": "Blue Ridge Tower 2"
+  }
+},
+{
+  "type": "way",
+  "id": 1068673200,
+  "center": {
+    "lat": 18.5781695,
+    "lon": 73.7384852
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 9"
+  }
+},
+{
+  "type": "way",
+  "id": 1068673201,
+  "center": {
+    "lat": 18.5775297,
+    "lon": 73.7410127
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 14"
+  }
+},
+{
+  "type": "way",
+  "id": 1068673202,
+  "center": {
+    "lat": 18.5765531,
+    "lon": 73.7376544
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 6"
+  }
+},
+{
+  "type": "way",
+  "id": 1068673203,
+  "center": {
+    "lat": 18.5781130,
+    "lon": 73.7392725
+  },
+  "tags": {
+    "building": "apartments",
+    "name": "Blue Ridge Tower 11"
+  }
+},
+{
+  "type": "way",
+  "id": 1112832238,
+  "center": {
+    "lat": 18.5117139,
+    "lon": 73.7721449
+  },
+  "tags": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:postcode": "411021",
+    "addr:street": "PINNACLE BROOKSIDE, Near, Mumbai Hwy, Vaidehi Enclave, Bavdhan,",
+    "building": "commercial",
+    "building:levels": "4",
+    "building:material": "glass",
+    "height": "15",
+    "name": "Sanjay Ghodawat Business Bay"
+  }
+},
+{
+  "type": "way",
+  "id": 1123597662,
+  "center": {
+    "lat": 18.5154512,
+    "lon": 73.9436417
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Amanora Lake House"
+  }
+},
+{
+  "type": "way",
+  "id": 1140696518,
+  "center": {
+    "lat": 18.5178147,
+    "lon": 73.9461150
+  },
+  "tags": {
+    "addr:city": "Pune",
+    "addr:postcode": "411028",
+    "addr:street": "Pipeline road",
+    "building": "retail",
+    "building:levels": "0",
+    "layer": "-1",
+    "name": "Amanora Plaza"
+  }
+},
+{
+  "type": "way",
+  "id": 1152682311,
+  "center": {
+    "lat": 18.5961157,
+    "lon": 73.7113580
+  },
+  "tags": {
+    "building": "yes",
+    "name": "SDB 5 Infosys",
+    "office": "company"
+  }
+},
+{
+  "type": "way",
+  "id": 1184139875,
+  "center": {
+    "lat": 18.5767417,
+    "lon": 73.7419742
+  },
+  "tags": {
+    "landuse": "construction",
+    "name": "Blue Ridge Tower 15,16 & 17"
+  }
+},
+{
+  "type": "way",
+  "id": 1202248667,
+  "center": {
+    "lat": 18.5253761,
+    "lon": 73.8264434
+  },
+  "tags": {
+    "addr:city": "Pune",
+    "addr:district": "pune",
+    "addr:postcode": "411016",
+    "addr:street": "Partrakar Nagar internal road",
+    "building": "apartments",
+    "building:levels": "4",
+    "description": "It's a PG Building for Girls. Rent is 7500 per month for 2sharing. deposite is 10000(One Time).",
+    "name": "Phoenix Building"
+  }
+},
+{
+  "type": "way",
+  "id": 1204091248,
+  "center": {
+    "lat": 18.5746480,
+    "lon": 73.7399389
+  },
+  "tags": {
+    "building": "apartments",
+    "height": "125",
+    "name": "Blue Ridge Tower 24 & 25"
+  }
+},
+{
+  "type": "way",
+  "id": 1235732361,
+  "center": {
+    "lat": 18.5791954,
+    "lon": 73.6901491
+  },
+  "tags": {
+    "addr:city": "Hinjawadi Phase 3",
+    "addr:district": "Pune",
+    "addr:housenumber": "R-3/1",
+    "addr:postcode": "411057",
+    "landuse": "residential",
+    "name": "EON Homes",
+    "name:en": "EON Homes",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1394094122,
+  "center": {
+    "lat": 18.5976766,
+    "lon": 73.7095853
+  },
+  "tags": {
+    "name": "Infosys line",
+    "reg_name": "Infosys Cricket"
+  }
+},
+{
+  "type": "way",
+  "id": 1410067936,
+  "center": {
+    "lat": 18.5810576,
+    "lon": 73.7407806
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Rajiv Gandhi Infotech Park",
+    "name:etymology:wikidata": "Q4593",
+    "short_name": "RGIP",
+    "website": "https://hiapune.in/about-rgip.html"
+  }
+},
+{
+  "type": "way",
+  "id": 1410295312,
+  "center": {
+    "lat": 18.5178276,
+    "lon": 73.9420288
+  },
+  "tags": {
+    "landuse": "residential",
+    "name": "Amanora The Fern",
+    "residential": "apartments"
+  }
+},
+{
+  "type": "way",
+  "id": 1410838194,
+  "center": {
+    "lat": 18.5783554,
+    "lon": 73.7420686
+  },
+  "tags": {
+    "addr:city": "Pimpri-Chinchwad",
+    "addr:housenumber": "Phase 1",
+    "addr:postcode": "411057",
+    "addr:street": "Blue Ridge Approach Road",
+    "amenity": "school",
+    "education": "school",
+    "name": "Blue Ridge Public School",
+    "name:en": "Blue Ridge Public School",
+    "name:mr": "ब्लू रिज शाळा"
+  }
+},
+{
+  "type": "way",
+  "id": 1411436822,
+  "center": {
+    "lat": 18.5380119,
+    "lon": 73.9109318
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Phoenix Hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1411467811,
+  "center": {
+    "lat": 18.5836913,
+    "lon": 73.7336600
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Cognizant"
+  }
+},
+{
+  "type": "way",
+  "id": 1413262081,
+  "center": {
+    "lat": 18.5136788,
+    "lon": 73.7684966
+  },
+  "tags": {
+    "landuse": "commercial",
+    "name": "Crown Business bay"
+  }
+},
+{
+  "type": "way",
+  "id": 1482788447,
+  "center": {
+    "lat": 18.5971397,
+    "lon": 73.7174947
+  },
+  "tags": {
+    "name": "Infosys",
+    "power": "substation",
+    "substation": "transmission",
+    "voltage": "220000"
+  }
+},
+{
+  "type": "way",
+  "id": 1517443436,
+  "center": {
+    "lat": 18.5880742,
+    "lon": 73.7377123
+  },
+  "tags": {
+    "name": "Persistent Systems",
+    "name:en": "Persistent Systems",
+    "name:hi": "पर्सिसटंट सिस्टीम्स",
+    "name:mr": "पर्सिसटंट सिस्टीम्स",
+    "office": "it"
+  }
+},
+{
+  "type": "way",
+  "id": 1537147330,
+  "center": {
+    "lat": 18.4986569,
+    "lon": 73.8208378
+  },
+  "tags": {
+    "addr:city": "Pune",
+    "addr:district": "Pune",
+    "addr:postcode": "411038",
+    "addr:street": "Paschimanagari, Kothrud",
+    "building": "commercial",
+    "layer": "1",
+    "name": "Gokhale Business Bay"
+  }
+},
+{
+  "type": "relation",
+  "id": 20273378,
+  "center": {
+    "lat": 18.5738184,
+    "lon": 73.7482327
+  },
+  "tags": {
+    "fixme": "Full route and stops need to be added",
+    "from": "Aundh Gaon",
+    "name": "Bus 124: Aundh Gaon => Neilsoft Company Infosys Phase 3",
+    "name:en": "Bus 124: Aundh Gaon => Neilsoft Company Infosys Phase 3",
+    "operator": "PMPML",
+    "public_transport:version": "2",
+    "ref": "124",
+    "roundtrip": "no",
+    "route": "bus",
+    "to": "Neilsoft Company Infosys Phase 3",
+    "type": "route"
+  }
+},
+{
+  "type": "relation",
+  "id": 20273379,
+  "center": {
+    "lat": 18.5738679,
+    "lon": 73.7501036
+  },
+  "tags": {
+    "from": "Neilsoft Company Infosys Phase 3",
+    "name": "Bus 124: Neilsoft Company Infosys Phase 3 => Aundh Gaon",
+    "name:en": "Bus 124: Neilsoft Company Infosys Phase 3 => Aundh Gaon",
+    "operator": "PMPML",
+    "public_transport:version": "2",
+    "ref": "124",
+    "roundtrip": "no",
+    "route": "bus",
+    "to": "Aundh Gaon",
+    "type": "route"
+  }
+}
+
+  ]
+}
